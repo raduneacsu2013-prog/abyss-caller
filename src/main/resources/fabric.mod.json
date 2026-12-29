@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "abysscaller",
+  "version": "1.0.0",
+  "name": "Abyss Caller",
+  "entrypoints": {
+    "main": [
+      "com.abyss.AbyssMod"
+    ],
+    "client": [
+      "com.abyss.AbyssClient"
+    ]
+  },
+  "mixins": [
+    "abysscaller.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
